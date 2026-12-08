@@ -30,7 +30,7 @@ I did my doctoral research at the [HCI Labs](https://www.informatik.tu-darmstadt
 
 ---
 
-## Research: Reducing Human Error Through Designing Interaction in Virtual Reality
+### Research: Reducing Human Error Through Designing Interaction in VR
 
 Selected Publications
 

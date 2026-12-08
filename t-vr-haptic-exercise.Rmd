@@ -1,0 +1,32 @@
+---
+title: "Exercise: Haptics Building Block (Meta XR)"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    collapsed: false
+    number_sections: false
+    toc_depth: 2
+---
+
+[Tutorial](https://developers.meta.com/vr/documentation/unity/unity-development-requirements/)
+
+## Hardware
+
+
+
+## Software
+
+- [Unity Hub](https://cloud.unity.com/organizations/18966625585456/onboarding/post-download?locale=en&code=CTrw7rSvgFCQwA-D-0CZjw011f&locale=en&session_state=76dce7babe37d37c981df6416b3009452bb77bbfa55dd76791b927e4f465ef91.Scy4mT6qqMPTfzTCh4GGww008f) can help us manage different versions and modules of Unity Editor. For this exercise, install **Unity Editor (6000.3 LTS)** with these modules:
+  - Android Build Support
+  - OpenJDK
+  - Android SDK and NDK Tools
+- [Set up Unity for VR development](https://developers.meta.com/horizon/documentation/unity/unity-project-setup): This page explains the compatibility of two XR plugins, Oculus XR (legacy) and Unity Open XR (future).
+- [Meta Quest link](https://developers.meta.com/horizon/documentation/unity/unity-link/) (highly recommended): If you use a Windows computer with a good graphic card, you can set up the Quest link to make the VR development on Unity easier.
+- Building apk is another way to develop VR in Unity, but painful. To avoid that in our 1.5 hrs exercise, I will set up a Windows computer for those who need it.
+- [SideQuest](https://sidequestvr.com/) allows you to install your apk to the Quest. SideQuest also provides broadcast view while using VR.
+- [Meta Quest XR Simulator](https://developers.meta.com/horizon/documentation/unity/xrsim-getting-started): This is a new tool provided by Meta. I haven't tried but perhaps it's worth a shot for non-Windows users.
+
+## Project
+
+https://www.youtube.com/watch?v=FWBeRqDaLTI

@@ -30,11 +30,16 @@ I did my doctoral research at the [HCI Labs](https://www.informatik.tu-darmstadt
 
 ---
 
-### Research: Reducing Human Error Through Designing Interaction in VR
+### Research: Improving Teleoperation through Designing Haptic Collaboration
 
 Selected Publications
 
-**1) Does the Peak-End Rule Apply to Judgments of Body Ownership in Virtual Reality?**
+**1) Haptically Together: A Literature Review on Haptic Feedback in Collaborative Virtual Environments**
+Collaborative virtual environments (CVEs) enable multiple users to interact in a shared virtual space, even when far apart. While researchers have explored haptic technologies to enhance CVEs, the highly interdisciplinary nature of the fields often leads to narrow perspectives, limiting awareness of broader trends and findings across disciplines. To gain a holistic understanding and provide practical guidance, we systematically reviewed 82 papers on the usage and evaluation of haptic feedback for collaborative tasks in CVEs, following PRISMA guidelines. Our analysis identifies a variety of collaborative tasks combined with different haptic feedback. While many evaluations show haptics improve collaborative performance and experiences, current haptic technologies often support simplified user representations such as virtual pointers, indicating a gap between complex virtual bodies in CVEs and available haptic technologies. We discuss the benefits, challenges, and open questions of using haptic feedback in CVEs, and provide recommendations for practitioners and researchers on haptic collaboration.
+
+**Accepted at CHI '27**
+
+**2) Does the Peak-End Rule Apply to Judgments of Body Ownership in Virtual Reality?**
 
 While body ownership is central to research in virtual reality (VR), it remains unclear how experiencing an avatar over time shapes a person's summary judgment of it. Such a judgment could be a simple average of the bodily experience, or it could follow the peak-end rule, which suggests that people's retrospective judgment correlates with the most intense and recent moments in their experiencing. We systematically manipulate body ownership over a three-minute avatar embodiment using visuomotor asynchrony. Asynchrony here serves to negatively influence body ownership.
 We conducted one lab study ($N=28$) and two online studies (pilot: $N=97$ and formal: $N=128$)
@@ -44,7 +49,7 @@ Our results indicate a significant order effect---later visuomotor asynchrony de
 [`r fa("book")` IJHCS '25](https://www.sciencedirect.com/science/article/pii/S1071581925002198)
 [`r fa("database")` OSF Repository](https://osf.io/8b4aw/overview)
 
-**2) The Darkside of Perceptual Manipulations in Virtual Reality**
+**3) The Darkside of Perceptual Manipulations in Virtual Reality**
 
 “Virtual-Physical Perceptual Manipulations” (VPPMs) such as redirected walking and haptics expand the user’s capacity to interact with Virtual Reality (VR) beyond what would ordinarily physically be possible. VPPMs leverage knowledge of the limits of human perception to effect changes in the user’s physical movements, becoming able to (perceptibly and imperceptibly) nudge their physical actions to enhance interactivity in VR. We explore the risks posed by the malicious use of VPPMs. First, we define, conceptualize and demonstrate the existence of VPPMs. Next, using speculative design workshops, we explore and characterize the threats/risks posed, proposing mitigations and preventative recommendations against the malicious use of VPPMs. Finally, we implement two sample applications to demonstrate how existing VPPMs could be trivially subverted to create the potential for physical harm. This paper aims to raise awareness that the current way we apply and publish VPPMs can lead to malicious exploits of our perceptual vulnerabilities.
 
@@ -53,7 +58,7 @@ Our results indicate a significant order effect---later visuomotor asynchrony de
 [`r fa("newspaper")` Le Monde](https://www.lemonde.fr/sciences/article/2022/10/18/la-realite-virtuelle-face-au-risque-de-detournement-malveillant-de-ses-outils_6146356_1650684.html)
 
 
-**3) FingerMapper: Mapping Finger Motions onto Virtual Arms to Enable Safe Virtual Reality Interaction in Confined Spaces**
+**4) FingerMapper: Mapping Finger Motions onto Virtual Arms to Enable Safe Virtual Reality Interaction in Confined Spaces**
 
 Whole-body movements enhance the presence and enjoyment of Virtual Reality (VR) experiences. However, using large gestures is often uncomfortable and impossible in confined spaces (e.g., public transport). We introduce FingerMapper, mapping small-scale finger motions onto virtual arms and hands to enable whole-body virtual movements in VR. In a first target selection study (n=13) comparing FingerMapper to hand tracking and ray-casting, we found that FingerMapper can significantly reduce physical motions and fatigue while having a similar degree of precision. In a consecutive study (n=13), we compared FingerMapper to hand tracking inside a confined space (the front passenger seat of a car). The results showed participants had significantly higher perceived safety and fewer collisions with FingerMapper while preserving a similar degree of presence and enjoyment as hand tracking. Finally, we present three example applications demonstrating how FingerMapper could be applied for locomotion and interaction for VR in confined spaces.
 

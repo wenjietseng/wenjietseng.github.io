@@ -30,7 +30,7 @@ I did my doctoral research at the [HCI Labs](https://www.informatik.tu-darmstadt
 
 ---
 
-### Research: Improving Teleoperation through Designing Haptic Collaboration
+### Research: Understanding and Designing Haptic Collaboration in VR
 
 Selected Publications
 
